@@ -1,0 +1,5 @@
+INFO:root:Training Started
+INFO:root:Dataset loaded
+INFO:root:Data Split Downloaded
+INFO:root:Model Training Completed
+INFO:root:Accuracy=1.0

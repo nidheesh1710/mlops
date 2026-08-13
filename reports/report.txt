@@ -1,0 +1,5 @@
+
+Traininmg Date:2026-08-13 12:57:30.401993
+Algorithm:Decision Tree
+Accuracy:1.0
+status:Success
